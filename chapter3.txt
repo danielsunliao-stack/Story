@@ -1,0 +1,5 @@
+cd file.name
+ls
+mkdir folder_name
+touch file.name
+code file.name

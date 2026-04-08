@@ -1,1 +1,5 @@
-Lorem ipsum
+git init
+git status
+git add file.name
+git commit -m "Message"
+git log
